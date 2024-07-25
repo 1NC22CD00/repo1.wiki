@@ -1,0 +1,1 @@
+__printf("hello world")__
