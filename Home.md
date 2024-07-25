@@ -1,2 +1,7 @@
-hello this is github lab
-maintain silence
+#include<stdio.h>
+int main()
+{
+int a=1;
+int b=8;
+print(a+b);
+}
